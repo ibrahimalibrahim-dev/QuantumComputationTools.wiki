@@ -70,23 +70,17 @@ $$
 
 #### For State $\(|0\rangle\)$
 
-$$
-\text{State} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}
-$$
-
-#### For State \( |0\rangle \)
-
 The initial quantum state \( |\psi\rangle \) is:
 
 $$
 \text{State} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}
 $$
 
-This state represents the quantum state \( |0\rangle \), which is the basis state where the first qubit (or system) is in the state \( |0\rangle \) and the second qubit (or system) is in the state \( |0\rangle \).
+This state represents the quantum state $\( |0\rangle \)$, which is the basis state where the first qubit (or system) is in the state $\( |0\rangle \)$ and the second qubit (or system) is in the state $\( |0\rangle \)$.
 
 **Probability of Measurement Outcomes:**
 
-The probabilities \( \text{prob}_1 \) and \( \text{prob}_2 \) for measurement outcomes associated with projectors \( P_1 \) and \( P_2 \) are calculated as:
+The probabilities $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ for measurement outcomes associated with projectors $\( P_1 \)$ and $\( P_2 \)$ are calculated as:
 
 $$
 \text{prob}_1 = \langle 0 | P_1 | 0 \rangle
@@ -96,14 +90,14 @@ $$
 \text{prob}_2 = \langle 0 | P_2 | 0 \rangle
 $$
 
-Here, \( P_1 \) and \( P_2 \) are projector operators associated with the measurement outcomes. \( \text{prob}_1 \) and \( \text{prob}_2 \) represent the probabilities of obtaining outcomes corresponding to \( P_1 \) and \( P_2 \), respectively, when measuring the state \( |0\rangle \).
+Here, $\( P_1 \)$ and $\( P_2 \)$ are projector operators associated with the measurement outcomes. $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ represent the probabilities of obtaining outcomes corresponding to $\( P_1 \)$ and $\( P_2 \)$, respectively, when measuring the state $\( |0\rangle \)$.
 
-These calculations determine the likelihood of observing each measurement outcome when starting in the quantum state \( |0\rangle \).
+These calculations determine the likelihood of observing each measurement outcome when starting in the quantum state $\( |0\rangle \)$.
 
 
 **Post-Measurement States:**
 
-After a measurement in quantum mechanics, the resulting states \( v_1^{\text{output}} \) and \( v_2^{\text{output}} \) for the state \( |\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle + i|1\rangle) \) are calculated as follows:
+After a measurement in quantum mechanics, the resulting states $\( v_1^{\text{output}} \)$ and $\( v_2^{\text{output}} \)$ for the state $\( |\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle + i|1\rangle) \)$ are calculated as follows:
 
 $$
 v_1^{\text{output}} = \frac{P_1 |\psi\rangle}{\sqrt{\text{prob}_1}}
@@ -113,21 +107,21 @@ $$
 v_2^{\text{output}} = \frac{P_2 |\psi\rangle}{\sqrt{\text{prob}_2}}
 $$
 
-Here, \( P_1 \) and \( P_2 \) are projector operators associated with the measurement outcomes. \( \text{prob}_1 \) and \( \text{prob}_2 \) represent the probabilities of obtaining outcomes corresponding to \( P_1 \) and \( P_2 \), respectively, when measuring the state \( |\psi\rangle \).
+Here, $\( P_1 \)$ and $\( P_2 \)$ are projector operators associated with the measurement outcomes. $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ represent the probabilities of obtaining outcomes corresponding to $\( P_1 \)$ and $\( P_2 \)$, respectively, when measuring the state $\( |\psi\rangle \)$.
 
-#### For State \( \frac{1}{\sqrt{2}}(|0\rangle + i|1\rangle) \)
+#### For State $\( \frac{1}{\sqrt{2}}(|0\rangle + i|1\rangle) \)$
 
-The initial quantum state \( |\psi\rangle \) is:
+The initial quantum state $\( |\psi\rangle \)$ is:
 
 $$
 \text{State} = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ i \end{pmatrix}
 $$
 
-This state represents a quantum superposition of \( |0\rangle \) and \( |1\rangle \), with specific complex coefficients.
+This state represents a quantum superposition of $\( |0\rangle \)$ and $\( |1\rangle \)$, with specific complex coefficients.
 
 **Probability of Measurement Outcomes:**
 
-The probabilities \( \text{prob}_1 \) and \( \text{prob}_2 \) for measurement outcomes associated with projectors \( P_1 \) and \( P_2 \) are calculated as:
+The probabilities $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ for measurement outcomes associated with projectors $\( P_1 \)$ and $\( P_2 \)$ are calculated as:
 
 $$
 \text{prob}_1 = \langle \psi | P_1 | \psi \rangle
@@ -137,14 +131,14 @@ $$
 \text{prob}_2 = \langle \psi | P_2 | \psi \rangle
 $$
 
-These equations determine the likelihood of observing each measurement outcome when measuring the state \( |\psi\rangle \).
+These equations determine the likelihood of observing each measurement outcome when measuring the state $\( |\psi\rangle \)$.
 
-These calculations illustrate how quantum measurement outcomes affect the quantum state \( |\psi\rangle \), leading to new states \( v_1^{\text{output}} \) and \( v_2^{\text{output}} \) based on the probabilities \( \text{prob}_1 \) and \( \text{prob}_2 \).
+These calculations illustrate how quantum measurement outcomes affect the quantum state $\( |\psi\rangle \)$, leading to new states $\( v_1^{\text{output}} \)$ and $\( v_2^{\text{output}} \)$ based on the probabilities $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$.
 
 
 **Post-Measurement States:**
 
-After a measurement in quantum mechanics, the resulting states \( v_1^{\text{output}} \) and \( v_2^{\text{output}} \) for the state \( |\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle - i|1\rangle) \) are calculated as follows:
+After a measurement in quantum mechanics, the resulting states $\( v_1^{\text{output}} \)$ and $\( v_2^{\text{output}} \)$ for the state $\( |\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle - i|1\rangle) \)$ are calculated as follows:
 
 $$
 v_1^{\text{output}} = \frac{P_1 |\psi\rangle}{\sqrt{\text{prob}_1}}
@@ -154,53 +148,53 @@ $$
 v_2^{\text{output}} = \frac{P_2 |\psi\rangle}{\sqrt{\text{prob}_2}}
 $$
 
-Here, \( P_1 \) and \( P_2 \) are projector operators associated with the measurement outcomes. \( \text{prob}_1 \) and \( \text{prob}_2 \) represent the probabilities of obtaining outcomes corresponding to \( P_1 \) and \( P_2 \), respectively, when measuring the state \( |\psi\rangle \).
+Here, $\( P_1 \)$ and $\( P_2 \)$ are projector operators associated with the measurement outcomes. $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ represent the probabilities of obtaining outcomes corresponding to $\( P_1 \)$ and $\( P_2 \)$, respectively, when measuring the state $\( |\psi\rangle \)$.
 
-#### For State \( \frac{1}{\sqrt{2}}(|0\rangle - i|1\rangle) \)
+#### For State $\( \frac{1}{\sqrt{2}}(|0\rangle - i|1\rangle) \)$
 
-The initial quantum state \( |\psi\rangle \) is:
+The initial quantum state $\( |\psi\rangle \)$ is:
 
 $$
 \text{State} = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ -i \end{pmatrix}
 $$
 
-This state is a superposition of \( |0\rangle \) and \( |1\rangle \) with specific complex coefficients, indicating a quantum superposition state.
+This state is a superposition of $\( |0\rangle \)$ and $\( |1\rangle \)$ with specific complex coefficients, indicating a quantum superposition state.
 
-These equations illustrate how measurement outcomes affect the quantum state \( |\psi\rangle \), producing new states \( v_1^{\text{output}} \) and \( v_2^{\text{output}} \) based on the probabilities \( \text{prob}_1 \) and \( \text{prob}_2 \).
+These equations illustrate how measurement outcomes affect the quantum state $\( |\psi\rangle \)$, producing new states $\( v_1^{\text{output}} \)$ and $\( v_2^{\text{output}} \)$ based on the probabilities $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$.
 
 **Probability of Measurement Outcomes:**
 
-The probability of measuring a specific outcome in quantum mechanics is calculated using the inner product between the initial quantum state \( |\psi\rangle \) and the projector operator \( P \). For the given state \( |\psi\rangle \), the probabilities \( \text{prob}_1 \) and \( \text{prob}_2 \) for measurement outcomes associated with projectors \( P_1 \) and \( P_2 \) are determined as follows:
+The probability of measuring a specific outcome in quantum mechanics is calculated using the inner product between the initial quantum state $\( |\psi\rangle \)$ and the projector operator $\( P \)$. For the given state $\( |\psi\rangle \)$, the probabilities $\( \text{prob}_1 \)$ and $\( \text{prob}_2 \)$ for measurement outcomes associated with projectors $\( P_1 \)$ and $\( P_2 \)$ are determined as follows:
 
 $$
 \text{prob}_1 = \langle \psi | P_1 | \psi \rangle
 $$
 
-This equation computes the probability of observing the outcome corresponding to \( P_1 \) when measuring the quantum state \( |\psi\rangle \). Here, \( P_1 \) is applied to \( |\psi\rangle \), and the inner product \( \langle \psi | P_1 | \psi \rangle \) quantifies this probability.
+This equation computes the probability of observing the outcome corresponding to $\( P_1 \)$ when measuring the quantum state $\( |\psi\rangle \)$. Here, $\( P_1 \)$ is applied to $\( |\psi\rangle \)$, and the inner product $\( \langle \psi | P_1 | \psi \rangle \)$ quantifies this probability.
 
 $$
 \text{prob}_2 = \langle \psi | P_2 | \psi \rangle
 $$
 
-Similarly, \( \text{prob}_2 \) calculates the probability associated with the measurement outcome represented by \( P_2 \). Applying \( P_2 \) to \( |\psi\rangle \) yields \( \langle \psi | P_2 | \psi \rangle \), indicating the likelihood of observing this particular measurement result.
+Similarly, $\( \text{prob}_2 \)$ calculates the probability associated with the measurement outcome represented by $\( P_2 \)$. Applying $\( P_2 \)$ to $\( |\psi\rangle \)$ yields $\( \langle \psi | P_2 | \psi \rangle \)$, indicating the likelihood of observing this particular measurement result.
 
-These probabilities are fundamental in quantum mechanics for predicting measurement outcomes and understanding the statistical distribution of results based on the initial quantum state \( |\psi\rangle \).
+These probabilities are fundamental in quantum mechanics for predicting measurement outcomes and understanding the statistical distribution of results based on the initial quantum state $\( |\psi\rangle \)$.
 
 
 **Post-Measurement States:**
 
-After a measurement in quantum mechanics, the state of the system changes according to the outcome obtained. For a given quantum state \( |\psi\rangle \), the post-measurement states \( v_1^{\text{output}} \) and \( v_2^{\text{output}} \) are calculated as follows:
+After a measurement in quantum mechanics, the state of the system changes according to the outcome obtained. For a given quantum state $\( |\psi\rangle \)$, the post-measurement states $\( v_1^{\text{output}} \)$ and $\( v_2^{\text{output}} \)$ are calculated as follows:
 
 $$
 v_1^{\text{output}} = \frac{P_1 |\psi\rangle}{\sqrt{\text{prob}_1}}
 $$
 
-This equation represents the state of the system after measuring with the projector \( P_1 \). \( P_1 \) is applied to the initial state \( |\psi\rangle \), and the result is normalized by \( \sqrt{\text{prob}_1} \), where \( \text{prob}_1 \) is the probability of obtaining the measurement outcome associated with \( P_1 \).
+This equation represents the state of the system after measuring with the projector $\( P_1 \)$. $\( P_1 \)$ is applied to the initial state $\( |\psi\rangle \)$, and the result is normalized by $\( \sqrt{\text{prob}_1} \)$, where $\( \text{prob}_1 \)$ is the probability of obtaining the measurement outcome associated with $\( P_1 \)$.
 
 $$
 v_2^{\text{output}} = \frac{P_2 |\psi\rangle}{\sqrt{\text{prob}_2}}
 $$
 
-Similarly, \( v_2^{\text{output}} \) denotes the state after measuring with \( P_2 \). Here, \( P_2 \) is applied to \( |\psi\rangle \), and the resulting vector is normalized by \( \sqrt{\text{prob}_2} \), where \( \text{prob}_2 \) represents the probability associated with \( P_2 \).
+Similarly, $\( v_2^{\text{output}} \)$ denotes the state after measuring with $\( P_2 \)$. Here, $\( P_2 \)$ is applied to $\( |\psi\rangle \)$, and the resulting vector is normalized by $\( \sqrt{\text{prob}_2} \)$, where $\( \text{prob}_2 \)$ represents the probability associated with $\( P_2 \)$.
 
 These post-measurement states are crucial in understanding how quantum systems evolve following measurement events, capturing the probabilistic nature of quantum measurements and their impact on the system's quantum state.
