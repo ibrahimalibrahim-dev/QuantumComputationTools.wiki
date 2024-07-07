@@ -70,7 +70,7 @@ $$
 
 #### For State $\(|0\rangle\)$
 
-The initial quantum state \( |\psi\rangle \) is:
+The initial quantum state $\( |\psi\rangle \)$ is:
 
 $$
 \text{State} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}
