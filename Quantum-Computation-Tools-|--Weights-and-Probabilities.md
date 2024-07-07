@@ -90,7 +90,7 @@ In quantum mechanics, projectors $\( P_i \)$ are operators that project a quantu
 
 - **Mathematical Representation:** For each $\( i \)$ from 1 to 4:
 
-  $$ P_i = v_i v_i^\dagger $$
+  $$\( P_i = v_i v_i^\dagger \)$$
 
   This expression computes the projector $\( P_i \)$ by multiplying the eigenvector $\( v_i \)$ with its conjugate transpose $\( v_i^\dagger \)$.
 
