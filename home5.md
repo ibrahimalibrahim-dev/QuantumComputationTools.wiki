@@ -25,57 +25,43 @@ $$
 4. Count the number of such pairs and display the pairs.
 
 #### Implementation:
-```matlab
-% Define the identity matrix and Pauli matrices
-I = [1 0; 0 1];
-X = [0 1; 1 0];
-Y = [0 -1i; 1i 0];
-Z = [1 0; 0 -1];
+Define the identity matrix \(I\) and Pauli matrices \(X\), \(Y\), and \(Z\) as follows:
 
-count = 0;
+$$
+I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+$$
 
-% Iterate over all combinations of Pauli matrices for a and b
-for i = 1:4
-    if i == 1
-        a = I;
-        Char_a = 'A_1=I';
-    elseif i == 2
-        a = X;
-        Char_a = 'A_1=X';
-    elseif i == 3
-        a = Y;
-        Char_a = 'A_1=Y';
-    else
-        a = Z;
-        Char_a = 'A_1=Z';
-    end
-    for n = 1:4
-        if n == 1
-            b = I;
-            Char_b = 'A_2=I';
-        elseif n == 2
-            b = X;
-            Char_b = 'A_2=X';
-        elseif n == 3
-            b = Y;
-            Char_b = 'A_2=Y';
-        else
-            b = Z;
-            Char_b = 'A_2=Z';
-        end
+Define the set of matrices \(\{I, X, Y, Z\}\). For \(i\) and \(j\) ranging from 1 to 4, assign matrices \(A_1\) and \(A_2\) based on the index:
 
-        % Check commutativity
-        if (kron(a,b) * kron(I,I) == kron(I,I) * kron(a,b)) && ...
-           (kron(a,b) * kron(Y,Y) == kron(Y,Y) * kron(a,b))
-            disp('E is')
-            disp(Char_a)
-            disp(Char_b)
-            disp('Count is')
-            count = count + 1;
-            disp(count)
-        end
-    end
-end
-```
+$$
+A_1 = \begin{cases} 
+I & \text{if } i = 1 \\ 
+X & \text{if } i = 2 \\ 
+Y & \text{if } i = 3 \\ 
+Z & \text{if } i = 4 
+\end{cases}, \quad
+A_2 = \begin{cases} 
+I & \text{if } j = 1 \\ 
+X & \text{if } j = 2 \\ 
+Y & \text{if } j = 3 \\ 
+Z & \text{if } j = 4 
+\end{cases}
+$$
+
+Initialize a counter:
+
+$$
+\text{count} = 0
+$$
+
+Check the commutativity of the Kronecker products \(\text{kron}(A_1, A_2)\) with \(\text{kron}(I, I)\) and \(\text{kron}(Y, Y)\):
+
+$$
+\text{count} = \sum_{i=1}^4 \sum_{j=1}^4 \delta\left( \text{kron}(A_1, A_2) \cdot \text{kron}(I, I) = \text{kron}(I, I) \cdot \text{kron}(A_1, A_2) \right) \cdot \delta\left( \text{kron}(A_1, A_2) \cdot \text{kron}(Y, Y) = \text{kron}(Y, Y) \cdot \text{kron}(A_1, A_2) \right)
+$$
+
+where \(\delta(\cdot)\) is an indicator function that is 1 if the condition is true and 0 otherwise.
+
+
 
 This script defines the Pauli matrices and iterates through all combinations to check for commutativity of their Kronecker product with $\( I \otimes I \)$ and $\( Y \otimes Y \)$. It counts and displays the valid pairs.
