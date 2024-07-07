@@ -25,13 +25,13 @@ $$
 4. Count the number of such pairs and display the pairs.
 
 #### Implementation:
-Define the identity matrix \(I\) and Pauli matrices \(X\), \(Y\), and \(Z\) as follows:
+Define the identity matrix $\(I\)$ and Pauli matrices $\(X\)$, $\(Y\)$, and $\(Z\)$ as follows:
 
 $$
 I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
 $$
 
-Define the set of matrices \(\{I, X, Y, Z\}\). For \(i\) and \(j\) ranging from 1 to 4, assign matrices \(A_1\) and \(A_2\) based on the index:
+Define the set of matrices $\(\{I, X, Y, Z\}\)$. For $\(i\)$ and $\(j\)$ ranging from 1 to 4, assign matrices $\(A_1\)$ and $\(A_2\)$ based on the index:
 
 $$
 A_1 = \begin{cases} 
@@ -54,13 +54,13 @@ $$
 \text{count} = 0
 $$
 
-Check the commutativity of the Kronecker products \(\text{kron}(A_1, A_2)\) with \(\text{kron}(I, I)\) and \(\text{kron}(Y, Y)\):
+Check the commutativity of the Kronecker products $\(\text{kron}(A_1, A_2)\)$ with $\(\text{kron}(I, I)\)$ and $\(\text{kron}(Y, Y)\)$:
 
 $$
 \text{count} = \sum_{i=1}^4 \sum_{j=1}^4 \delta\left( \text{kron}(A_1, A_2) \cdot \text{kron}(I, I) = \text{kron}(I, I) \cdot \text{kron}(A_1, A_2) \right) \cdot \delta\left( \text{kron}(A_1, A_2) \cdot \text{kron}(Y, Y) = \text{kron}(Y, Y) \cdot \text{kron}(A_1, A_2) \right)
 $$
 
-where \(\delta(\cdot)\) is an indicator function that is 1 if the condition is true and 0 otherwise.
+where $\(\delta(\cdot)\)$ is an indicator function that is 1 if the condition is true and 0 otherwise.
 
 
 
