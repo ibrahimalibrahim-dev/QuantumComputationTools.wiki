@@ -1,9 +1,7 @@
-Let's delve into the problem step by step, including detailed mathematical explanations and proofs.
-
-### Q3: Find the average value of $\(\langle H \rangle\)$ of this observable with respect to $\(|v\rangle\)$ and $\(|w\rangle\)$
+### Find the average value of $\(\langle H \rangle\)$ of this observable with respect to $\(|v\rangle\)$ and $\(|w\rangle\)$
 
 #### Problem Statement:
-Given a quantum observable $\( H \)$ and state vectors $\(|v\rangle\)$ and $\(|w\rangle\)$, we are to find the expectation values $\(\langle H \rangle_v\)$ and $\(\langle H \rangle_w\)$.
+Given a quantum observable $\( H \)$ and state vectors $\(|v\rangle\)$ and $\(|w\rangle\)$, the objective is to find the expectation values $\(\langle H \rangle_v\)$ and $\(\langle H \rangle_w\)$.
 
 #### Mathematical Background:
 The expectation value (or average value) of an observable $\( H \)$ in a quantum state $\(|\psi\rangle\)$ is given by:
@@ -28,31 +26,6 @@ $$
 #### Steps:
 1. Compute the conjugate transpose of $\(|v\rangle\)$ and $\(|w\rangle\)$.
 2. Compute the expectation values $\(\langle H \rangle_v\)$ and $\(\langle H \rangle_w\)$.
-
-#### Computation:
-
-Let's implement this in Matlab:
-
-```matlab
-% Define the observable H
-H = [1 0 0 1; 0 5/2 -5/2 0; 0 -5/2 5/2 0; 1 0 0 1];
-
-% Define the state vector |v>
-v = (1/sqrt(2)) * [1; 0; -1i; 0];
-
-% Define the state vector |w>
-w = [0; 1/sqrt(2); -1/sqrt(2); 0];
-
-% Compute the expectation value of H with respect to |v>
-H_v = v' * H * v;
-disp('Expectation value of H with respect to |v>:');
-disp(H_v);
-
-% Compute the expectation value of H with respect to |w>
-H_w = w' * H * w;
-disp('Expectation value of H with respect to |w>:');
-disp(H_w);
-```
 
 ### Explanation:
 
@@ -107,14 +80,10 @@ $$
 
 This method and Matlab code will calculate the expectation values correctly for the given vectors and observable.
 
----
-
-Now, let's move on to the next part of the task.
-
-### Q6: Find $\( S \)$ (length of Kronecker Product)
+### Find $\( S \)$ (length of Kronecker Product)
 
 #### Problem Statement:
-Calculate the length of the Kronecker product of matrices $\( X \)$ and $\( X \)$.
+objective is to calculate the length of the Kronecker product of matrices $\( X \)$ and $\( X \)$.
 
 #### Mathematical Background:
 The Kronecker product of two matrices $\( A \in \mathbb{C}^{m \times n} \)$ and $\( B \in \mathbb{C}^{p \times q} \)$ is a block matrix:
@@ -131,20 +100,6 @@ a_{m1}B & a_{m2}B & \cdots & a_{mn}B \\
 $$
 
 If $\( A \)$ is $\( 2 \times 2 \)$ and $\( B \)$ is $\( 2 \times 2 \)$, the Kronecker product $\( A \otimes B \)$ will be $\( 4 \times 4 \)$.
-
-#### Computation:
-
-Let's implement this in Matlab:
-
-```matlab
-% Define the Pauli matrix X
-X = [0 1; 1 0];
-
-% Compute the length of the Kronecker product of X and X
-length_kron = length(kron(X, X));
-disp('Length of the Kronecker product of X and X:');
-disp(length_kron);
-```
 
 ### Explanation:
 
@@ -174,14 +129,10 @@ $$
 
    The result is a $\( 4 \times 4 \)$ matrix, so the length (number of elements in one dimension) is 4.
 
----
-
-Finally, let's verify the inner product.
-
 ### Verification of Inner Product
 
 #### Problem Statement:
-Calculate the inner product of vectors $\([0; 1]\)$ and $\([0, 1]\)$.
+Objective is to calculate the inner product of vectors $\([0; 1]\)$ and $\([0, 1]\)$.
 
 #### Mathematical Background:
 The inner product of two vectors $\(\mathbf{a}\)$ and $\(\mathbf{b}\)$ is given by:
@@ -191,21 +142,6 @@ $$
 \mathbf{a} \cdot \mathbf{b} = \mathbf{a}^T \mathbf{b}
 \]
 $$
-
-#### Computation:
-
-Let's implement this in Matlab:
-
-```matlab
-% Define the vectors
-vec1 = [0; 1];
-vec2 = [0 1];
-
-% Compute the inner product
-inner_product = vec1' * vec2;
-disp('Inner product of [0; 1] and [0 1]:');
-disp(inner_product);
-```
 
 ### Explanation:
 
@@ -227,4 +163,4 @@ $$
 
 This will yield the correct inner product.
 
-By following these detailed explanations and calculations, we ensure accuracy and clarity in understanding the quantum mechanical concepts and their corresponding Matlab implementations.
+By following these detailed explanations and calculations,  accuracy and clarity can be achieved in understanding the quantum mechanical concepts and their corresponding Matlab implementations.
