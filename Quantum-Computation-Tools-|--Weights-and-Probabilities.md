@@ -1,6 +1,4 @@
-## Measurement of $\( \rho \)$ with Respect to Projectors $\( P_1 \)$, $\( P_2 \)$, and $\( P_3 \)$
-
-### Calculating Measurement Probabilities
+## Measurement of $\( \rho \)$ with Respect to Projectors $\( P_1 \)$, $\( P_2 \)$, and $\( P_3 \)$: Calculating Measurement Probabilities
 
 Given projectors $\( P_1 \)$, $\( P_2 \)$, and $\( P_3 \)$, and the density operator $\( \rho \)$, the probability of measuring $\( \rho \)$ with respect to each projector is given by:
 
