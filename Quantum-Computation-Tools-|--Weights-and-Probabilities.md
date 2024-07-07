@@ -103,9 +103,9 @@ where $\( V \)$ is the matrix of eigenvectors and $\( D \)$ is the diagonal matr
 3. **Construct the Spectral Decomposition**:
    Use the eigenvalues and eigenvectors to construct $\( H \)$ as:
 
-   $$
-   H = \sum_i \lambda_i v_i v_i^\dagger
-   $$
+$$
+H = \sum_i \lambda_i v_i v_i^\dagger
+$$
 
 By following these steps, the matrix $\( H \)$ is decomposed into its spectral components, providing a clear representation of its eigenvalues and eigenvectors.
 
