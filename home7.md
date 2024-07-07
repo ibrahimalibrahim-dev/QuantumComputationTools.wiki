@@ -16,9 +16,11 @@ This document explores matrix operations and verifies orthogonality using MATLAB
 
 ### Orthogonality Verification
 Matrix $P$ is defined as:
+
 $$
-P = \frac{1}{4} (I_3 + X_3 + X_Z_Y + I_Y_Z)
+P = \frac{1}{4} (I_3 + X_3 + X_{ZY} + I_{YZ})
 $$
+
 where:
 - $I_3 = \text{kron(I, kron(I, I))}$,
 - $X_3 = \text{kron(X, kron(X, X))}$,
@@ -27,6 +29,7 @@ where:
 
 ### Proof of Orthogonality
 To verify orthogonality, calculate projections $P_1$, $P_2$, and $P_3$:
+
 $$
 P_1 = A_1 \cdot P \cdot A_1
 $$
