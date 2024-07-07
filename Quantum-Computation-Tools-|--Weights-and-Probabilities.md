@@ -58,6 +58,8 @@ $$
 
 ### Constructing a Mixed State Density Operator
 
+Let's correct and elaborate on the explanation step-by-step. 
+
 ### Calculating the Mixed State Density Operator
 
 Given vectors $\( v_1 \)$ and $\( v_2 \)$:
@@ -91,7 +93,12 @@ Here:
    v_1 v_1^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ -1 \\ 0 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 & 1 & -1 & 0 \end{pmatrix} \right)
    $$
    $$
-   = \frac{1}{2} \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 1 & -1 & 0 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}
+   = \frac{1}{2} \begin{pmatrix} 
+   0 & 0 & 0 & 0 \\ 
+   0 & 1 & -1 & 0 \\ 
+   0 & -1 & 1 & 0 \\ 
+   0 & 0 & 0 & 0 
+   \end{pmatrix}
    $$
 
 2. **Projector for $\( v_2 \)$:**
@@ -99,7 +106,12 @@ Here:
    v_2 v_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ 1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & 1 \end{pmatrix} \right)
    $$
    $$
-   = \frac{1}{2} \begin{pmatrix} 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix}
+   = \frac{1}{2} \begin{pmatrix} 
+   1 & 0 & 0 & 1 \\ 
+   0 & 0 & 0 & 0 \\ 
+   0 & 0 & 0 & 0 \\ 
+   1 & 0 & 0 & 1 
+   \end{pmatrix}
    $$
 
 #### Constructing the Density Operator:
@@ -107,20 +119,47 @@ Here:
 Combining these projectors with their respective probabilities:
 
 $$
-\rho = \frac{3}{4} \left( \frac{1}{2} \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 1 & -1 & 0 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix} \right) + \frac{1}{4} \left( \frac{1}{2} \begin{pmatrix} 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix} \right)
+\rho = \frac{3}{4} \left( \frac{1}{2} \begin{pmatrix} 
+0 & 0 & 0 & 0 \\ 
+0 & 1 & -1 & 0 \\ 
+0 & -1 & 1 & 0 \\ 
+0 & 0 & 0 & 0 
+\end{pmatrix} \right) + \frac{1}{4} \left( \frac{1}{2} \begin{pmatrix} 
+1 & 0 & 0 & 1 \\ 
+0 & 0 & 0 & 0 \\ 
+0 & 0 & 0 & 0 \\ 
+1 & 0 & 0 & 1 
+\end{pmatrix} \right)
 $$
 
 Simplifying this expression:
 
 $$
-\rho = \frac{3}{8} \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 1 & -1 & 0 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix} + \frac{1}{8} \begin{pmatrix} 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix}
+\rho = \frac{3}{8} \begin{pmatrix} 
+0 & 0 & 0 & 0 \\ 
+0 & 1 & -1 & 0 \\ 
+0 & -1 & 1 & 0 \\ 
+0 & 0 & 0 & 0 
+\end{pmatrix} + \frac{1}{8} \begin{pmatrix} 
+1 & 0 & 0 & 1 \\ 
+0 & 0 & 0 & 0 \\ 
+0 & 0 & 0 & 0 \\ 
+1 & 0 & 0 & 1 
+\end{pmatrix}
 $$
 
 Combining the matrices:
 
 $$
-\rho = \begin{pmatrix} \frac{1}{8} & 0 & 0 & \frac{1}{8} \\ 0 & \frac{3}{8} & -\frac{3}{8} & 0 \\ 0 & -\frac{3}{8} & \frac{3}{8} & 0 \\ \frac{1}{8} & 0 & 0 & \frac{1}{8} \end{pmatrix}
+\rho = \begin{pmatrix} 
+\frac{1}{8} & 0 & 0 & \frac{1}{8} \\ 
+0 & \frac{3}{8} & -\frac{3}{8} & 0 \\ 
+0 & -\frac{3}{8} & \frac{3}{8} & 0 \\ 
+\frac{1}{8} & 0 & 0 & \frac{1}{8} 
+\end{pmatrix}
 $$
+
+#### Conclusion:
 
 The density operator $\( \rho \)$ encapsulates the mixed state of the system, representing a probabilistic mixture of the states $\( v_1 \)$ and $\( v_2 \)$. This operator is crucial for describing the statistical properties of quantum systems that are not in pure states, providing a comprehensive picture of the quantum state probabilities and their respective projectors.
 
