@@ -1,3 +1,7 @@
+
+![image](https://github.com/EngrIbrahimAdnan/QuantumComputationTools/assets/123921774/e2e13c5d-2cae-43b6-bc31-9dbfc9f6373a)
+
+
 ### Problem Statement:
 Find all $\( 4 \)$-tensors $\( a \otimes b \otimes c \)$ such that $\( (a \otimes b \otimes c) \cdot I_8 = I_8 \cdot (a \otimes b \otimes c) \)$, $\( (a \otimes b \otimes c) \cdot X_8 = X_8 \cdot (a \otimes b \otimes c) \)$, $\( (a \otimes b \otimes c) \cdot X_{ZY} = X_{ZY} \cdot (a \otimes b \otimes c) \)$, and $\( (a \otimes b \otimes c) \cdot I_{YZ} = I_{YZ} \cdot (a \otimes b \otimes c) \)$.
 
