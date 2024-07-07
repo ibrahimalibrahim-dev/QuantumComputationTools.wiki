@@ -55,13 +55,6 @@ $$
 
 
 ## Density Operator from Mixed State
-
-### Constructing a Mixed State Density Operator
-
-Let's correct and elaborate on the explanation step-by-step. 
-
-### Calculating the Mixed State Density Operator
-
 Given vectors $\( v_1 \)$ and $\( v_2 \)$:
 
 $$
@@ -90,9 +83,10 @@ Here:
 
 1. **Projector for $v_1$:**
 
-   $$
-   v_1 v_1^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ -1 \\ 0 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 & 1 & -1 & 0 \end{pmatrix} \right)
-   $$
+$$
+v_1 v_1^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ -1 \\ 0 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 & 1 & -1 & 0 \end{pmatrix} \right)
+$$
+
    $$
    = \frac{1}{2} \begin{pmatrix} 
    0 & 0 & 0 & 0 \\ 
@@ -104,9 +98,9 @@ Here:
 
 2. **Projector for $v_2$:**
 
-   $$
-   v_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ 1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & 1 \end{pmatrix} \right)
-   $$
+$$
+v_2 v_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ 1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & 1 \end{pmatrix} \right)
+$$ 
 
 
    $$
