@@ -210,7 +210,7 @@ disp(prob_2);
 disp(prob_3);
 
 % Confirming vector v'
-disp('Confirming vector |v'⟩:');
+disp("Confirming vector |v'⟩:");
 disp(P_1 * v / sqrt(prob_1));
 disp(P_2 * v / sqrt(prob_2));
 disp(P_3 * v / sqrt(prob_3));
@@ -240,7 +240,7 @@ disp(prob_2);
 disp(prob_3);
 
 % Confirming vector |w'⟩:
-disp('Confirming vector |w'⟩:');
+disp("Confirming vector |w'⟩:");
 disp(P_1 * w / sqrt(prob_1));
 disp(P_2 * w / sqrt(prob_2));
 disp(P_3 * w / sqrt(prob_3));
