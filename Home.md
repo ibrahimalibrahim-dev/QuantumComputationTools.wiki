@@ -153,23 +153,28 @@ disp('Second Output for |0> state:');
 disp(v_2_output);
 ```
 
-#### For State \(|1\rangle\)
+#### For State $\(|1\rangle\)$
+
 $$
 \text{State} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
 $$
 
 **Probability of Measurement Outcomes:**
+
 $$
 \text{prob}_1 = \langle 1 | P_1 | 1 \rangle
 $$
+
 $$
 \text{prob}_2 = \langle 1 | P_2 | 1 \rangle
 $$
 
 **Post-Measurement States:**
+
 $$
 v_1^{\text{output}} = \frac{P_1 |1\rangle}{\sqrt{\text{prob}_1}}
 $$
+
 $$
 v_2^{\text{output}} = \frac{P_2 |1\rangle}{\sqrt{\text{prob}_2}}
 $$
