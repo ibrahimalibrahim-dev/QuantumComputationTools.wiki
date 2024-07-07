@@ -25,12 +25,49 @@ $$
 B_1 = \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ 1 \\ 0 \end{pmatrix}, \quad B_2 = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ -1 \end{pmatrix}
 $$
 
-The corresponding density operators are:
+The corresponding density operators are constructed as:
 
 $$
 \rho_{AB} = B_i B_i^\dagger \quad \text{for } i = 1, 2
 $$
 
+**Proof for $\( B_1 \)$:**
+
+1. Calculate $\( B_1 B_1^\dagger \)$:
+
+$$
+B_1 B_1^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ 1 \\ 0 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 & 1 & 1 & 0 \end{pmatrix} \right)
+$$
+
+2. Simplify the expression:
+
+$$
+B_1 B_1^\dagger = \frac{1}{2} \begin{pmatrix} 
+   0 & 0 & 0 & 0 \\ 
+   0 & 1 & 1 & 0 \\ 
+   0 & 1 & 1 & 0 \\ 
+   0 & 0 & 0 & 0 
+   \end{pmatrix}
+$$
+
+**Proof for $\( B_2 \)$:**
+
+1. Calculate $\( B_2 B_2^\dagger \)$:
+
+$$
+B_2 B_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ -1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & -1 \end{pmatrix} \right)
+$$
+
+2. Simplify the expression:
+
+$$
+B_2 B_2^\dagger = \frac{1}{2} \begin{pmatrix} 
+   1 & 0 & 0 & -1 \\ 
+   0 & 0 & 0 & 0 \\ 
+   0 & 0 & 0 & 0 \\ 
+   -1 & 0 & 0 & 1 
+   \end{pmatrix}
+$$
 
 ## Spectral Decomposition
 
@@ -47,12 +84,30 @@ H = \begin{pmatrix}
 \end{pmatrix}
 $$
 
-The spectral decomposition is found by calculating the eigenvalues and eigenvectors of $\( H \)$:
+The spectral decomposition of $\( H \)$ is found by calculating the eigenvalues and eigenvectors of $\( H \)$. This decomposition is expressed as:
 
 $$
 H = V D V^\dagger
 $$
 
+where $\( V \)$ is the matrix of eigenvectors and $\( D \)$ is the diagonal matrix of eigenvalues.
+
+**Steps to Perform Spectral Decomposition:**
+
+1. **Find the Eigenvalues**:
+   Solve the characteristic equation $\( \text{det}(H - \lambda I) = 0 \)$ to find the eigenvalues $\( \lambda_i \)$.
+
+2. **Find the Eigenvectors**:
+   For each eigenvalue $\( \lambda_i \)$, solve the equation $\( (H - \lambda_i I)v_i = 0 \)$ to find the corresponding eigenvector $\( v_i \)$.
+
+3. **Construct the Spectral Decomposition**:
+   Use the eigenvalues and eigenvectors to construct $\( H \)$ as:
+
+   $$
+   H = \sum_i \lambda_i v_i v_i^\dagger
+   $$
+
+By following these steps, the matrix $\( H \)$ is decomposed into its spectral components, providing a clear representation of its eigenvalues and eigenvectors.
 
 ## Density Operator from Mixed State
 Given vectors $\( v_1 \)$ and $\( v_2 \)$:
