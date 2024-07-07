@@ -88,7 +88,8 @@ Here:
 
 #### Calculation of Projectors:
 
-1. **Projector for $\( v_1 \)$:**
+1. **Projector for $v_1$:**
+
    $$
    v_1 v_1^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \\ 1 \\ -1 \\ 0 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 0 & 1 & -1 & 0 \end{pmatrix} \right)
    $$
@@ -101,10 +102,13 @@ Here:
    \end{pmatrix}
    $$
 
-2. **Projector for $\( v_2 \)$:**
+2. **Projector for $v_2$:**
+
    $$
-   v_2 v_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ 1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & 1 \end{pmatrix} \right)
+   v_2^\dagger = \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ 0 \\ 1 \end{pmatrix} \right) \left( \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 0 & 0 & 1 \end{pmatrix} \right)
    $$
+
+
    $$
    = \frac{1}{2} \begin{pmatrix} 
    1 & 0 & 0 & 1 \\ 
