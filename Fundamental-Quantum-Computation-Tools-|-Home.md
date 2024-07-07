@@ -1,5 +1,3 @@
-# Quantum Computation Tools Documentation
-
 ## Projector Operators
 
 ### Checking Projector Properties
