@@ -25,102 +25,60 @@ $$
 4. Confirm the tensors are mutually orthogonal using their projectors $\( P \)$, $\( P_1 \)$, $\( P_2 \)$, and $\( P_3 \)$.
 
 #### Implementation:
-```matlab
-% Define the identity matrix and Pauli matrices
-I = [1 0; 0 1];
-X = [0 1; 1 0];
-Y = [0 -1i; 1i 0];
-Z = [1 0; 0 -1];
 
-% Define 8-dimensional identity and tensor products
-I_8 = kron(kron(I, I), I);
-X_8 = kron(kron(X, X), X);
-X_Z_Y = kron(kron(X, Z), Y);
-I_Y_Z = kron(kron(I, Y), Z);
+Define the identity matrix and Pauli matrices
+$$
+I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+$$
 
-count = 0;
+Define 8-dimensional identity and tensor products
 
-% Iterate over all combinations of Pauli matrices for a, b, and c
-for i = 1:4
-    if i == 1
-        a = I;
-        Char_a = 'a=I';
-    elseif i == 2
-        a = X;
-        Char_a = 'a=X';
-    elseif i == 3
-        a = Y;
-        Char_a = 'a=Y';
-    else
-        a = Z;
-        Char_a = 'a=Z';
-    end
-    for n = 1:4
-        if n == 1
-            b = I;
-            Char_b = 'b=I';
-        elseif n == 2
-            b = X;
-            Char_b = 'b=X';
-        elseif n == 3
-            b = Y;
-            Char_b = 'b=Y';
-        else
-            b = Z;
-            Char_b = 'b=Z';
-        end
-        for m = 1:4
-            if m == 1
-                c = I;
-                Char_c = 'c=I';
-            elseif m == 2
-                c = X;
-                Char_c = 'c=X';
-            elseif m == 3
-                c = Y;
-                Char_c = 'c=Y';
-            else
-                c = Z;
-                Char_c = 'c=Z';
-            end
+$$
+I_8 = I \otimes I \otimes I, \quad X_8 = X \otimes X \otimes X, \quad XZY = X \otimes Z \otimes Y, \quad IYZ = I \otimes Y \otimes Z
+$$
 
-            % Check commutativity with all tensors
-            result = kron(kron(a, b), c);
-            if result * I_8 == I_8 * result && ...
-               result * X_8 == X_8 * result && ...
-               result * X_Z_Y == X_Z_Y * result && ...
-               result * I_Y_Z == I_Y_Z * result
-                disp(' ')
-                count = count + 1;
-                disp(Char_a)
-                disp(Char_b)
-                disp(Char_c)
-            end
-        end
-    end
-end
+$$
+\text{count} = 0;
+$$
 
-% Check that projectors are mutually orthogonal
-I_3 = kron(I, kron(I, I));
-X_3 = kron(X, kron(X, X));
-X_Z_Y = kron(X, kron(Z, Y));
-I_Y_Z = kron(I, kron(Y, Z));
+Iterate over all combinations of Pauli matrices for a, b, and c
 
-P = 1/4 * (I_3 + X_3 + X_Z_Y + I_Y_Z);
+$$
+\text{for } i = 1:4
+    \text{for } n = 1:4
+        \text{for } m = 1:4
+$$
 
-A_1 = kron(X, kron(Y, Y));
-A_2 = kron(I, kron(Z, Z));
-A_17 = kron(Z, kron(X, I));
-A_18 = kron(Y, kron(I, X));
-A_33 = kron(I, kron(Z, X));
-A_34 = kron(X, kron(Y, I));
+$$
+\quad \quad \quad \quad \text{Check commutativity with all tensors}
+        \text{result} = (a \otimes b \otimes c)
+$$
 
-P_1 = A_1 * P * A_1;
-P_2 = A_17 * P * A_17;
-P_3 = A_34 * P * A_34;
+Check that projectors are mutually orthogonal
 
-P + P_1 + P_2 + P_3;
-P * P_3;
-```
+$$
+I_3 = I \otimes I \otimes I, \quad X_3 = X \otimes X \otimes X, \quad XZY = X \otimes Z \otimes Y, \quad IYZ = I \otimes Y \otimes Z
+$$
+
+$$
+P = \frac{1}{4} \left( I_3 + X_3 + XZY + IYZ \right)
+$$
+
+$$
+A_1 = X \otimes Y \otimes Y, \quad A_2 = I \otimes Z \otimes Z, \quad A_{17} = Z \otimes X \otimes I, \quad A_{18} = Y \otimes I \otimes X, \quad A_{33} = I \otimes Z \otimes X, \quad A_{34} = X \otimes Y \otimes I
+$$
+
+$$
+P_1 = A_1 \cdot P \cdot A_1, \quad P_2 = A_{17} \cdot P \cdot A_{17}, \quad P_3 = A_{34} \cdot P \cdot A_{34}
+$$
+
+$$
+P + P_1 + P_2 + P_3
+$$
+
+$$
+P \cdot P_3
+$$
+
 
 This script iterates through all combinations of $\( a \)$, $\( b \)$, and $\( c \)$ being $\( I \)$, $\( X \)$, $\( Y \)$, and $\( Z \)$, checking for commutativity with specified tensors. It also confirms the orthogonality of the resulting projectors.
