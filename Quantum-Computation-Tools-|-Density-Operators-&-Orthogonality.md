@@ -36,26 +36,6 @@ $$
 \text{Tr}(p) = 1
 $$
 
-**Matlab Implementation:**
-```matlab
-% Define matrix p
-p = [1/8 0 0 1/8; 0 3/8 -3/8 0; 0 -3/8 3/8 0; 1/8 0 0 1/8];
-
-% Check that p is Hermitian
-disp('p is Hermitian:');
-disp(p');
-disp(p);
-
-% Calculate and display eigenvalues of p
-[V, D] = eig(p);
-disp('Eigenvalues of p:');
-disp(D);
-
-% Check that the trace of p is 1
-disp('Trace of p:');
-disp(trace(p));
-```
-
 ## Pure State vs. Mixed State
 
 ### Checking if $\( \rho \)$ Defines a Pure State or Mixed State
@@ -63,13 +43,6 @@ disp(trace(p));
 For a density matrix $\( \rho \)$:
 - If $\( \text{Tr}(\rho^2) = 1 \)$, it represents a pure state.
 - If $\( \text{Tr}(\rho^2) < 1 \)$, it represents a mixed state.
-
-**Matlab Implementation:**
-```matlab
-% Check whether p defines a pure state or mixed state
-disp('Trace of p^2:');
-disp(trace(p^2));
-```
 
 ## Unitary Transformation on Density Operator
 
@@ -89,24 +62,6 @@ The new density operator $\( p' \)$ after applying a unitary transformation $\( 
 $$
 p' = U p U^\dagger
 $$
-
-**Matlab Implementation:**
-```matlab
-% Define Pauli matrices
-I = [1 0; 0 1];
-X = [0 1; 1 0];
-Y = [0 -1i; 1i 0];
-Z = [1 0; 0 -1];
-
-% Define unitary transformation U
-U = kron(Y, X);
-
-% Calculate new density operator p'
-p_new = U * p * U';
-
-disp('New density operator p'':');
-disp(p_new);
-```
 
 ## Projector Operators for Quantum Measurement
 
@@ -142,11 +97,14 @@ P_3 = \frac{1}{2} \begin{pmatrix}
 $$
 
 **Properties to Check:**
+
 1. **Idempotent Property**:
 
 $$
 P_i^2 = P_i \quad \text{for all } i
 $$
+
+The idempotent property states that each projector \( P_i \) satisfies \( P_i^2 = P_i \), indicating that applying the projector twice yields the same result as applying it once.
 
 2. **Hermitian Property**:
 
@@ -154,11 +112,15 @@ $$
 P_i^\dagger = P_i \quad \text{for all } i
 $$
 
+The hermitian property asserts that each projector \( P_i \) is Hermitian, meaning \( P_i^\dagger = P_i \). This property ensures that the projectors correspond to observable quantities in quantum mechanics.
+
 3. **Orthogonality**:
 
 $$
 P_i P_j = 0 \quad \text{for } i \ne j
 $$
+
+The orthogonality property states that different projectors \( P_i \) and \( P_j \) are orthogonal, meaning \( P_i P_j = 0 \) when \( i \ne j \). This condition ensures that measurements corresponding to different projectors are mutually exclusive.
 
 4. **Completeness**:
 
@@ -166,38 +128,6 @@ $$
 P_1 + P_2 + P_3 = I_4
 $$
 
-**Matlab Implementation:**
-```matlab
-% Define projectors P_1, P_2, and P_3
-P_1 = [1 0 0 0; 0 1 0 0; 0 0 0 0; 0 0 0 0];
-P_2 = 1/2 * [0 0 0 0; 0 0 0 0; 0 0 1 1; 0 0 1 1];
-P_3 = 1/2 * [0 0 0 0; 0 0 0 0; 0 0 1 -1; 0 0 -1 1];
+The completeness property asserts that the sum of all projectors \( P_1, P_2, \) and \( P_3 \) equals the identity operator \( I_4 \). This implies that the projectors form a complete set of measurements, covering all possible outcomes.
 
-% Check idempotent property
-disp('P_i * P_i = P_i for all i:');
-disp(P_1 * P_1);
-disp(P_2 * P_2);
-disp(P_3 * P_3);
-
-% Check Hermitian property
-disp('P_i^\dagger = P_i:');
-if P_1' == P_1 
-    disp('P_1 passes'); 
-end
-if P_2' == P_2 
-    disp('P_2 passes'); 
-end
-if P_3' == P_3 
-    disp('P_3 passes'); 
-end
-
-% Check orthogonality
-disp('P_i * P_j = 0 for all i ≠ j:');
-disp(P_1 * P_2);
-disp(P_1 * P_3);
-disp(P_2 * P_3);
-
-% Check completeness
-disp('P_1 + P_2 + P_3 = I_4:');
-disp(P_1 + P_2 + P_3);
-```
+These properties are fundamental in quantum mechanics for defining and verifying the characteristics of projector operators used in measurements and quantum state representations.
