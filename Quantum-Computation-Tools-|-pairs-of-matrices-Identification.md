@@ -1,3 +1,5 @@
+![image](https://github.com/EngrIbrahimAdnan/QuantumComputationTools/assets/123921774/c02f9c63-8ef3-43fd-b2ad-b01966e6524e)
+
 ### Problem Statement:
 Identify pairs of matrices $\( a \)$ and $\( b \)$ such that their Kronecker product $\( a \otimes b \)$ commutes with both $\( I \otimes I \)$ and $\( Y \otimes Y \)$. Count the number of such pairs.
 
