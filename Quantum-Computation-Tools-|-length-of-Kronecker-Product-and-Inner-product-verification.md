@@ -1,3 +1,7 @@
+
+![image](https://github.com/EngrIbrahimAdnan/QuantumComputationTools/assets/123921774/389a2350-0340-4925-82a8-9c54950e3415)
+
+
 ### Find the average value of $\(\langle H \rangle\)$ of this observable with respect to $\(|v\rangle\)$ and $\(|w\rangle\)$
 
 #### Problem Statement:
