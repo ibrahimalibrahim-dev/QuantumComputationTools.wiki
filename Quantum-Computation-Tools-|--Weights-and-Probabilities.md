@@ -1,5 +1,3 @@
-# Quantum Computation Tools Documentation
-
 ## Measurement of $\( \rho \)$ with Respect to Projectors $\( P_1 \)$, $\( P_2 \)$, and $\( P_3 \)$
 
 ### Calculating Measurement Probabilities
