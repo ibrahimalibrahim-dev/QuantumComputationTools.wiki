@@ -104,7 +104,7 @@ $$
 P_i^2 = P_i \quad \text{for all } i
 $$
 
-The idempotent property states that each projector \( P_i \) satisfies \( P_i^2 = P_i \), indicating that applying the projector twice yields the same result as applying it once.
+The idempotent property states that each projector $\( P_i \)$ satisfies $\( P_i^2 = P_i \)$, indicating that applying the projector twice yields the same result as applying it once.
 
 2. **Hermitian Property**:
 
@@ -112,7 +112,7 @@ $$
 P_i^\dagger = P_i \quad \text{for all } i
 $$
 
-The hermitian property asserts that each projector \( P_i \) is Hermitian, meaning \( P_i^\dagger = P_i \). This property ensures that the projectors correspond to observable quantities in quantum mechanics.
+The hermitian property asserts that each projector $\( P_i \)$ is Hermitian, meaning $\( P_i^\dagger = P_i \)$. This property ensures that the projectors correspond to observable quantities in quantum mechanics.
 
 3. **Orthogonality**:
 
@@ -120,7 +120,7 @@ $$
 P_i P_j = 0 \quad \text{for } i \ne j
 $$
 
-The orthogonality property states that different projectors \( P_i \) and \( P_j \) are orthogonal, meaning \( P_i P_j = 0 \) when \( i \ne j \). This condition ensures that measurements corresponding to different projectors are mutually exclusive.
+The orthogonality property states that different projectors $\( P_i \)$ and $\( P_j \)$ are orthogonal, meaning $\( P_i P_j = 0 \)$ when $\( i \ne j \)$. This condition ensures that measurements corresponding to different projectors are mutually exclusive.
 
 4. **Completeness**:
 
@@ -128,6 +128,6 @@ $$
 P_1 + P_2 + P_3 = I_4
 $$
 
-The completeness property asserts that the sum of all projectors \( P_1, P_2, \) and \( P_3 \) equals the identity operator \( I_4 \). This implies that the projectors form a complete set of measurements, covering all possible outcomes.
+The completeness property asserts that the sum of all projectors $\( P_1, P_2, \)$ and $\( P_3 \)$ equals the identity operator $\( I_4 \)$. This implies that the projectors form a complete set of measurements, covering all possible outcomes.
 
 These properties are fundamental in quantum mechanics for defining and verifying the characteristics of projector operators used in measurements and quantum state representations.
